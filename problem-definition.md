@@ -122,3 +122,19 @@ Sl.No | Functions
 
 Design a semi-automatic ball launching machine, which is able to do accurate ball launching, it should be portable and user friendly.Machine must not exceed the volume of 5 cubic feets , should be able to launch atleast two balls (each sized cricket ball) per 10 sec, budget to build should not exceed Rs. 5000 and it should work for 3 hours continuously. Machine should indicate the user after launching process is completed and should not do launching in case if the batter is not present.(Detect the angle given by the user)
 
+### 1.5 Establish Functions
+Step 1: Prepare a list of design functions
+<html>
+<body>
+<!--StartFragment-->
+
+Sl.No | Functions
+-- | --
+01 | launch the shuttle 
+02 | shuttle is launched according to the user 
+03 | set the angle of launch
+04 | set the speed of the shuttle  
+05 | hold the shuttle 
+
+## Problem definition version 1.3 :-
+disign a semi automatic shuttle cock launching machine, which is able to do accurate launch as directed it should be portable and easy to use . the machine should not exceed 5 cubic f, should be able to launch atleast 3 shuttlecocks as directed by the user budget to build should not exceed 4k and it should work 3hr continuously and machine should indicate the shuttlecock and should not  do launching in case shuttlecocks are not present 
